@@ -9,3 +9,4 @@
   - [ ] Mezuro
   - [ ] Noosfero
 - [ ] need to create a locale dir in external plugins to generate *.po 
+- [ ] fetch plugin data does not log erros when fails
