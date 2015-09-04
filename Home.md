@@ -1,6 +1,7 @@
 #TODO
 
 - [ ] move super_archives to an external plugin
+   - [ ] decouple search from super_archives
 - [ ] `colab-admin` task that generates plugins structures (similar to `django-admin startapp`)
 - [ ] reduce duplicated code between plugins using django helpers
 - [ ] remove namespace from plugin's configuration file. It should be set by the plugin itself
@@ -10,3 +11,5 @@
   - [ ] Noosfero
 - [ ] need to create a locale dir in external plugins to generate *.po 
 - [ ] fetch plugin data does not log erros when fails
+- [ ] implement generic feed support using plugin data
+- [ ] implement generic API support using plugin data
