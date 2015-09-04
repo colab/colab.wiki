@@ -2,6 +2,9 @@
 
 - [ ] move super_archives to an external plugin
    - [ ] decouple search from super_archives
+   - [ ] decouple accounts from super_archives
+   - [ ] decouple dashboard from super_archives
+- [ ] implement widgets architecture
 - [ ] `colab-admin` task that generates plugins structures (similar to `django-admin startapp`)
 - [ ] reduce duplicated code between plugins using django helpers
 - [ ] remove namespace from plugin's configuration file. It should be set by the plugin itself
