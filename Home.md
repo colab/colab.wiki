@@ -1,5 +1,6 @@
 #TODO
 
+- [ ] reimplement the way TEMPLATE_DIRS and STATICFILES_DIRS are set (it should be done like MIDDLEWARE_CLASSES and TEMPLATE_CONTEXT_PROCESSORS)
 - [ ] move super_archives to an external plugin
    - [ ] decouple search from super_archives
    - [ ] decouple accounts from super_archives
