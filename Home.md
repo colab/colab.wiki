@@ -1,5 +1,6 @@
 #TODO
 
+- [ ] **STARTED** [#66] `colab-admin` task that generates plugins structures (similar to `django-admin startapp`)
 - [ ] reimplement the way TEMPLATE_DIRS and STATICFILES_DIRS are set (it should be done like MIDDLEWARE_CLASSES and TEMPLATE_CONTEXT_PROCESSORS)
    - [ ] maybe write template loader (https://github.com/django/django/blob/master/django/template/loader.py)
 - [ ] move super_archives to an external plugin
@@ -8,7 +9,6 @@
    - [ ] decouple dashboard from super_archives
    - [ ] rename whatever is needed and move to external repo
 - [ ] implement widgets architecture
-- [ ] `colab-admin` task that generates plugins structures (similar to `django-admin startapp`)
 - [ ] reduce duplicated code between plugins using django helpers
 - [ ] remove namespace from plugin's configuration file. It should be set by the plugin itself
 - [ ] add coverage for plugin
